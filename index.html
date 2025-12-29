@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>المجال الإدراكي - أمام</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- شاشة البداية -->
+<div id="startScreen" class="screen active">
+    <h1>🎯 المجال الإدراكي - أمام</h1>
+    <button onclick="startGame()">ابدأ</button>
+</div>
+
+<!-- شاشة اللعب -->
+<div id="gameScreen" class="screen">
+    <video id="fariedVideo" class="faried" autoplay muted></video>
+    <audio id="instructionAudio"></audio>
+
+    <div class="choices">
+        <img id="correctImg">
+        <img id="wrongImg">
+    </div>
+</div>
+
+<!-- شاشة التعزيز -->
+<div id="rewardScreen" class="screen">
+    <video id="rewardVideo" autoplay></video>
+    <audio id="rewardAudio"></audio>
+</div>
+
+<!-- شاشة النهاية -->
+<div id="endScreen" class="screen">
+    <h1>👏 أحسنت!</h1>
+    <button onclick="exitGame()">خروج</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
